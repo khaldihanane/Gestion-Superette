@@ -28,9 +28,40 @@ Mini-projet de Génie logiciel(S5): application desktop de gestion d'une supére
 ```
 src/superette/
  ├─ model/
+     ├─ ApprovisionnementFrame.java
+     ├─ Caissier.java
+     ├─ Categorie.java
+     ├─ Fournisseur.java
+     ├─ LigneVente.java
+     ├─ Produit.java
+     └─Vente.java
  ├─ dao/
+     ├─ ApprovisionnementDao.java
+     ├─ CaissierDao.java
+     ├─ CategorieDao.java
+     ├─ FournisseurDao.java
+     ├─ ProduitDao.java
+     └─VenteDao.java
+      
  ├─ présentation
+     ├─ApprovisionnementFrame.java
+     ├─CaissierFrame.java
+     ├─CategorieFrame.java
+     ├─ConnexionFrame.java
+     ├─EtatsFrame.java
+     ├─FournisseurFram.javae
+     ├─Main.java
+     ├─ProduitFrame.java
+     ├─TableauBordFrame.java
+     └─VenteFrame.java
  ├─ métie/
+      ├─ApprovisionnementService.java
+      ├─CaissierService.java
+      ├─CategorieService.java
+      ├─FournisseurService.java
+      ├─ProduitService.java
+      └─VenteService.java
+      
  └─ util/
          ├─theme.java
          └─ ConnexionBD.java
