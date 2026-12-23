@@ -27,7 +27,7 @@ Mini-projet de Génie logiciel(S5): application desktop de gestion d'une supére
 
 ```
 src/superette/
- ├─ model/
+ ├─ modele/
      ├─ ApprovisionnementFrame.java
      ├─ Caissier.java
      ├─ Categorie.java
@@ -54,7 +54,7 @@ src/superette/
      ├─ProduitFrame.java
      ├─TableauBordFrame.java
      └─VenteFrame.java
- ├─ métie/
+ ├─ metier/
       ├─ApprovisionnementService.java
       ├─CaissierService.java
       ├─CategorieService.java
@@ -109,4 +109,4 @@ src/superette/
 
 ## Auteur
 
-Projet réalisé dans le cadre d'une formation en informatique.
+Projet réalisé dans le cadre d'une formation en informatique L3.
